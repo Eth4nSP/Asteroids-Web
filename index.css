@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    font-family: Arial, sans-serif;
+}
+
+.game-container {
+    text-align: center;
+}
+
+h1 {
+    color: #00d4ff;
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #00d4ff;
+    letter-spacing: 3px;
+}
+
+#gameCanvas {
+    border: 3px solid #00d4ff;
+    background-color: #0f0f1e;
+    box-shadow: 0 0 20px #00d4ff;
+    display: block;
+    margin: 0 auto;
+}
